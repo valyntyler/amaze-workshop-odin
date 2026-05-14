@@ -11,6 +11,16 @@
           packages = with pkgs; [
             just
             odin
+
+            # karl2d dependencies
+            clang
+            alsa-lib
+            udev
+            wayland
+            libGL
+            libxkbcommon
+            libx11
+            mesa
           ];
         };
       };
