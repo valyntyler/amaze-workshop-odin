@@ -10,6 +10,10 @@ main :: proc() {
         k2.clear(k2.LIGHT_BLUE)
         k2.draw_text("Hellope!", {50, 50}, 100, k2.DARK_BLUE)
         k2.present()
+
+	    if k2.key_went_down(.Q) {
+        k2.shutdown()
+      }
     }
 
     k2.shutdown()
